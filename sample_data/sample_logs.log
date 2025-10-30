@@ -1,0 +1,6 @@
+2025-01-10T12:05:01Z INFO api - GET /api/tickets
+2025-01-10T12:05:02Z INFO db - query Tickets WHERE Status='New'
+2025-01-10T12:05:05Z ERROR api - NullReference on TicketsController.Get
+2025-01-11T08:15:10Z INFO api - POST /api/tickets
+2025-01-11T08:15:11Z WARN api - Slow response 550ms
+2025-01-12T09:01:03Z INFO api - PATCH /api/tickets/5/status/Resolved

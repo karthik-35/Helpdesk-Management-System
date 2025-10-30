@@ -1,0 +1,8 @@
+body{font-family:system-ui, Arial, sans-serif;margin:0;padding:0;background:#fafafa}
+header{background:#111;color:#fff;padding:12px 16px}
+main{padding:16px;display:grid;grid-template-columns:1fr 2fr;gap:16px}
+section{background:#fff;border-radius:12px;padding:12px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+table{width:100%;border-collapse:collapse}
+th,td{border-bottom:1px solid #eee;padding:8px;text-align:left}
+button{padding:6px 10px;border-radius:8px;border:1px solid #ddd;background:#f7f7f7;cursor:pointer}
+input,textarea,select{width:100%;margin:6px 0;padding:8px;border:1px solid #ddd;border-radius:8px}
